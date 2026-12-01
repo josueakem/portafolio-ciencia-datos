@@ -18,8 +18,8 @@ https://www.datos.gob.mx/dataset/ocupacion_hotelera_70_destinos_principales_moni
 - **centro**: Nombre del centro turí­stico.
 - **categoria**: Nivel de categorí­a del centro turístico. (1-5 estrellas)
 - **cuartos_disponibles**: Número de cuartos disponibles.
-- **cuartos_ocupados_no_residentes**: Cuartos ocupados por no residentes (no viven en el centro).
-- **cuartos_ocupados_residentes**: Cuartos ocupados por residentes (viven en el centro).
+- **cuartos_ocupados_no_residentes**: Cuartos ocupados por no residentes (no viven en el país).
+- **cuartos_ocupados_residentes**: Cuartos ocupados por residentes (viven en el país).
 - **llegada_turistas_no_residentes**: Llegadas de turistas no residentes.
 - **llegada_turistas_residentes**: Llegadas de turistas residentes.
 - **turistas_noche_no_residentes**: Suma de noches de estadía por no residentes.
