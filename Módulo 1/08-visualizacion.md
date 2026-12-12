@@ -21,7 +21,7 @@
 
 **Gráfico antes**
 
-<img src="img/Imagen3.png" alt="Gráfica de resultados" width="500">
+<img src="img/grafico 2.png" alt="Gráfica de resultados" width="500">
 
 **Gráfico después**
 
