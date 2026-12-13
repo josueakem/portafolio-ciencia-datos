@@ -21,9 +21,9 @@ https://www.datos.gob.mx/dataset/ocupacion_hotelera_70_destinos_principales_moni
 
 ## Análisis
 - Promedio mensual de llegada de turistas no residentes (5 estrellas) por subtipo de centro: Máximo en Centros Integralmente Planeados con 90,534 turistas/mes.
-- Total anual de llegada de turistas residentes por categoría hotelera (2023): Liderado por hoteles de 4 estrellas con 15,084,716 turistas.
+- Total anual de llegada de turistas residentes por categoría hotelera (2023): Liderado por hoteles de 4 estrellas con 22,349,786 turistas.
 - Rango de disponibilidad de cuartos (3 estrellas) por tipo de centro: Máximo de 396,087 cuartos (Centros de Ciudades) y mínimo de 1,400 cuartos (Centros de Playa).
-- Promedio mensual de turistas-noche de no residentes: 28,987 noches-turista por mes.
+- Promedio de turistas-noche de residentes: 28,987 noches-turista por mes.
 - Desviación estándar de cuartos ocupados por turistas residentes: 27,375.6 cuartos (alta dispersión respecto a la media).
 
 ### Capturas
