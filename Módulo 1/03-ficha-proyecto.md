@@ -1,7 +1,7 @@
 # 3. Ficha del proyecto
 
 ## Título del proyecto
-Análisis de patrones de ocupación hotelera y demanda turística en los 70 destinos principales de México.
+Análisis de patrones de ocupación hotelera y demanda turística en los 64 destinos principales de México.
 
 ## Pregunta
 ¿Cómo ha cambiado la llegada de turistas nacionales entre 2016 y 2024 según el tipo de destino y la categoría del hotel?
