@@ -26,7 +26,7 @@ https://www.datos.gob.mx/dataset/ocupacion_hotelera_70_destinos_principales_moni
 - Promedio mensual de turistas-noche de no residentes: 28,987 noches-turista por mes.
 - Desviación estándar de cuartos ocupados por turistas residentes: 27,375.6 cuartos (alta dispersión respecto a la media).
 
-**Capturas**
+### Capturas
 
 ![](img/resumen.png)
 
@@ -39,7 +39,7 @@ https://www.datos.gob.mx/dataset/ocupacion_hotelera_70_destinos_principales_moni
 ## Hallazgos
 En los centros tradicionales dentro de los destinos de playa se perdieron 3.5 millones de turistas nacionales entre 2022 y 2024, mientras el resto de los centros de playa se mantenían las llegadas estables o crecían; por eso recomendamos implementar campañas de promoción y paquetes dirigidos al turismo nacional en estos destinos, para recuperar parte de la demanda y evitar que continúe disminuyendo.
 
-**Gráficos**
+### Gráficos
 
 ![](img/visuales.png)
 
@@ -51,7 +51,7 @@ En los centros tradicionales dentro de los destinos de playa se perdieron 3.5 mi
 
 ## Consideraciones éticas
 
-**Checklist**
+### Checklist
 | # | Pregunta | Sí/No | En una línea |
 | :---: | :--- | :---: | :--- |
 | 1 | ¿Datos personales? | ❌ | Datos agregados por centro turístico. Sensibles, tampoco |
@@ -63,10 +63,17 @@ En los centros tradicionales dentro de los destinos de playa se perdieron 3.5 mi
 | 7 | ¿Escala? |  | 64 centros turísticos. |
 | 8 | ¿Apelar? | ❌ | Si un hotel reporta mal a Datatur, el dato queda fijo en el histórico. |
 
-**Ficha de datos del dataset**
+### Ficha de datos del dataset
 
 - **Origen y periodo:** Plataforma Nacional de Datos Abiertos, base de ocupación hotelera en los 70 destinos principales monitoreados Datatur, 2016–2024.
 - **Datos personales:** Ninguno, son agregados por destino, categoría y mes sin personas identificables.
 - **Quién falta:** Destinos fuera del catálogo de 64 centros y alojamiento no hotelero (como Airbnb).
 - **Sesgo conocido:** Sobrerrepresentación de ciudades y destinos del interior.
 - **No usarlo para:** Evaluar hoteles individuales, medir turismo informal o recortar apoyo a plazas pequeñas.
+
+## Valor y siguientes pasos
+El valor de mi análisis es que permite decidir en qué destinos y categorías hoteleras enfocar inversión y campañas de promoción según la evolución de la demanda nacional; podría ser de apoyo para inversionistas hoteleros o gerentes de departamentos como Marketing u Operaciones.
+
+- **Python**: Realizar limpieza del dataset, cálculos de métricas inciales o gráficos de variables de interés para después ahondar en un análisis más profundo.
+- **Modelo**: Ajustar un modelo de predicción o pronóstico sobre la llegada de turistas nacionales para los próximos 5 o 10 años.
+- **Despliegue**: Subir el modelo a la nube (por ejemplo, con una API) para que cualquier persona pueda consultar los pronósticos.
